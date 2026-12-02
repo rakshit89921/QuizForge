@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+data/*.db
+data/*.db-journal
+!data/.gitkeep
+
+# fine-tuning: datasets, checkpoints and model files stay local (GB-sized)
+finetune/data/
+finetune/exports/
+finetune/quizforge_colab.zip
+
+# fine-tuned model files are shared separately (model_files/README.md)
+model_files/*.gguf
+# the team zip made by make_share_zip.bat
+dist/
